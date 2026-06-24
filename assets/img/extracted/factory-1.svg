@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Factory placeholder">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g)"/>
+  <g fill="#e2e8f0" opacity=".85">
+    <rect x="140" y="320" width="920" height="320" rx="28"/>
+    <rect x="220" y="260" width="160" height="130" rx="18"/>
+    <rect x="410" y="260" width="160" height="130" rx="18"/>
+    <rect x="600" y="260" width="160" height="130" rx="18"/>
+    <rect x="790" y="260" width="160" height="130" rx="18"/>
+  </g>
+  <text x="60" y="110" font-family="ui-sans-serif, system-ui, -apple-system" font-size="56" fill="#e2e8f0" opacity=".9">HECOTH</text>
+  <text x="60" y="170" font-family="ui-sans-serif, system-ui, -apple-system" font-size="28" fill="#cbd5e1" opacity=".9">Placeholder image (replace with your real factory photo)</text>
+</svg>
+

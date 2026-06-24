@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Tractor placeholder">
+  <rect width="1200" height="750" fill="#0f172a"/>
+  <rect x="0" y="0" width="1200" height="750" fill="url(#g)" opacity=".25"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F855A"/>
+      <stop offset="1" stop-color="#276749"/>
+    </linearGradient>
+  </defs>
+  <g fill="#e2e8f0" opacity=".9">
+    <circle cx="340" cy="540" r="90"/>
+    <circle cx="760" cy="560" r="120"/>
+  </g>
+  <g fill="#e2e8f0" opacity=".85">
+    <rect x="380" y="360" width="360" height="120" rx="24"/>
+    <rect x="500" y="280" width="180" height="120" rx="20"/>
+    <rect x="740" y="400" width="180" height="70" rx="18"/>
+  </g>
+  <text x="60" y="110" font-family="ui-sans-serif, system-ui, -apple-system" font-size="56" fill="#e2e8f0" opacity=".9">HECOTH</text>
+  <text x="60" y="170" font-family="ui-sans-serif, system-ui, -apple-system" font-size="28" fill="#cbd5e1" opacity=".9">Placeholder image (replace with your real product photo)</text>
+</svg>
+

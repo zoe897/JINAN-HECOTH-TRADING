@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="HECOTH">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F855A" />
+      <stop offset="1" stop-color="#276749" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="256" height="256" rx="48" fill="url(#g)" />
+  <g fill="#ffffff">
+    <path d="M64 168V88h18v30h28V88h18v80h-18v-32H82v32H64z" />
+    <path d="M164 168V88h18v80h-18z" opacity=".9" />
+  </g>
+</svg>
+

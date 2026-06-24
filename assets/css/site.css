@@ -1,0 +1,25 @@
+/* HECOTH static site - minimal shared styles */
+
+/* Better font rendering */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* RTL helpers: used by existing HTML classnames */
+[dir='rtl'] .rtl-flex-row-reverse {
+  flex-direction: row-reverse;
+}
+[dir='rtl'] .rtl-text-right {
+  text-align: right;
+}
+[dir='rtl'] .rtl-justify-end {
+  justify-content: flex-end;
+}
+
+/* Keep long words/URLs from breaking layout */
+.break-anywhere {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
